@@ -1,6 +1,6 @@
-# CampusPilot AI
+# Brigade CampusOS
 
-CampusPilot AI is an autonomous AI agent that helps college students manage academics, projects, internships, hackathons, certifications, placements, and career growth from one dashboard.
+Brigade CampusOS (formerly CampusPilot AI) is an autonomous AI agent that helps college students manage academics, projects, internships, hackathons, certifications, placements, and career growth from one dashboard.
 
 ## Tech Stack
 - **Frontend**: Next.js (App Router), React, TypeScript, Tailwind CSS, Framer Motion, Shadcn UI
